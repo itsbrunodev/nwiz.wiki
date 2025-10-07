@@ -64,6 +64,23 @@ Each device has a configuration modal with several tabs.
   - Assign an **IP Address**, **Subnet Mask**, and **Default Gateway**.
   - Manage the device's single network connection.
 
+You are right. The real-time validation is a key feature that should be highlighted in the guide.
+
+I have updated the wiki page to include a new section called "Real-time Issue Detection." This section explains how nwiz automatically finds and displays configuration problems, helping you build a valid and functional network.
+
+Here is the updated section for the wiki.
+
+## Real-time Issue Detection
+
+As you build and configure your network, nwiz runs a real-time validation engine in the background. If any configuration problems are found, an **Issues** panel will appear at the top of the main page.
+
+This panel helps you quickly identify and fix common network errors.
+
+- **Errors (Red):** These are critical issues that will likely prevent your network from functioning correctly, such as duplicate IP addresses.
+- **Warnings (Yellow):** These are potential problems or non-standard configurations, like an interface that has an IP address assigned but is currently disabled (`shutdown`).
+
+This immediate feedback loop allows you to correct mistakes before you export the commands or deploy the configuration.
+
 ## Saving and Sharing
 
 You can save your work and share it with others.
