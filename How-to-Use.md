@@ -5,7 +5,7 @@ This guide explains how to use nwiz to create, configure, and export network top
 The nwiz interface is divided into three main sections:
 
 - **Devices:** A list of all devices in your current network. From here, you can view, configure, or remove each device.
-- **Network:** A visual representation of your network's connections. This helps you understand the topology at a glance.
+- **Network Visualization:** A visual representation of your network's connections. This helps you understand the topology at a glance.
 - **Commands:** A real-time display of the generated Cisco IOS commands for each configured network device.
 
 ## Building a Network
